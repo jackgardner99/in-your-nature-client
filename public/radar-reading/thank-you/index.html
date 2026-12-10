@@ -26,7 +26,8 @@
       <h1 style="font-size:44px;">You're in. Let's start reading!</h1>
       <p class="muted">Your book and video links are on their way to your email. You can also start right here.</p>
       <!-- JACK: link to the book PDF download -->
-      <p id="bookDl" hidden><a class="btn" id="bookLink" href="#">Download Book 1 (PDF)</a></p>
+      <p id="bookDl" hidden><a class="btn" id="bookLink" href="#">Download Book 1 (PDF)</a>
+        <a class="btn teal" id="tabletLink" href="#">Download the tablet version</a></p>
 
       <!-- JACK: show this block only to buyers who added the Picture Letter Cards, and link it to the cards download (Products/RADAR-Picture-Letter-Cards-Book1.zip) -->
       <div class="addon-ty" id="addonTy" hidden><b>You added the Picture Letter Cards!</b><span class="small muted">Open the tap-to-transform cards on a phone or tablet, or print the flashcards. Use them for a few minutes a day alongside Book 1.</span>
@@ -41,7 +42,8 @@
   </div>
 </section>
 
-<section class="band-white tight">
+<!-- Unit 2 to 8 videos are for buyers only (Kadi), so this list shows only for a paid order. -->
+<section class="band-white tight" id="videos" hidden>
   <div class="wrap narrow" style="margin:0 auto;">
     <h2 class="center" style="font-size:30px;">Your video lessons</h2>
     <p class="center muted small">Bookmark this page. Each unit in your book also links to its video.</p>
@@ -51,7 +53,7 @@
       <a href="/radar/4/">Unit 4 · b d p</a><a href="/radar/5/">Unit 5 · blends</a><a href="/radar/6/">Unit 6 · double letters</a><a href="/radar/7/">Unit 7 · magic e</a>
       <a href="/radar/8/">Unit 8 · first stories</a>
     </div>
-    <p class="center small muted" style="margin-top:22px;">Questions? Email <a href="mailto:getinyournature@gmail.com">getinyournature@gmail.com</a>. And when your child reads their first word, we'd love to hear about it!</p>
+    <p class="center small muted" style="margin-top:22px;">Questions? Email <a href="mailto:radarreadingkids@gmail.com">radarreadingkids@gmail.com</a>. And when your child reads their first word, we'd love to hear about it!</p>
   </div>
 </section>
 
@@ -73,7 +75,9 @@
       .then(function (d) {
         if (!d.ok) return;
         document.getElementById('bookLink').href = d.downloads.book;
+        document.getElementById('tabletLink').href = d.downloads['book-tablet'];
         document.getElementById('bookDl').hidden = false;
+        document.getElementById('videos').hidden = false;
         if (d.cards && d.downloads.cards) {
           document.getElementById('cardsLink').href = d.downloads.cards;
           document.getElementById('addonTy').hidden = false;

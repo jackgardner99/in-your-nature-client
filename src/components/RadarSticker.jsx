@@ -9,7 +9,7 @@ function RadarSticker() {
         aria-label="Is your child struggling with reading? See how RADAR Reading helps"
       >
         <span className="badge">New</span>
-        <img src="/radar-reading/img/book1-cover.jpg" alt="RADAR Reading Book 1 cover" />
+        <img src="/radar-reading/img/01-cover.jpg" alt="RADAR Reading Book 1 cover" />
         <span className="txt">
           <span className="q">Is your child struggling with reading?</span>
           <span className="s">Let them move. Watch them read. RADAR Reading by Ms. Kadi.</span>

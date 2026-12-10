@@ -155,7 +155,7 @@ section.tight{padding:48px 0}
 .cart-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start}
 .gallery .main{background:#fff;border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);display:flex;justify-content:center}
 .gallery .main img{max-height:560px;width:auto;border-radius:8px}
-.thumbs{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:12px}
+.thumbs{display:grid;grid-template-columns:repeat(9,1fr);gap:8px;margin-top:12px}
 .thumbs button{border:2px solid transparent;border-radius:10px;padding:0;background:#fff;cursor:pointer;overflow:hidden}
 .thumbs button.on{border-color:var(--orange)}
 .thumbs img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top}
