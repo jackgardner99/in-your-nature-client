@@ -29,10 +29,6 @@
       <p id="bookDl" hidden><a class="btn" id="bookLink" href="#">Download Book 1 (PDF)</a>
         <a class="btn teal" id="tabletLink" href="#">Download the tablet version</a></p>
 
-      <!-- JACK: show this block only to buyers who added the Picture Letter Cards, and link it to the cards download (Products/RADAR-Picture-Letter-Cards-Book1.zip) -->
-      <div class="addon-ty" id="addonTy" hidden><b>You added the Picture Letter Cards!</b><span class="small muted">Open the tap-to-transform cards on a phone or tablet, or print the flashcards. Use them for a few minutes a day alongside Book 1.</span>
-        <p style="margin:10px 0 0;"><a class="btn teal" id="cardsLink" href="#">Download the Picture Letter Cards</a></p></div>
-
       <div class="ty-steps">
         <div><b>1. Read pages iv to xi</b><span class="small muted">The "for grown-ups" pages take about 10 minutes and show you how every lesson works.</span></div>
         <div><b>2. Sing the theme song</b><span class="small muted">It teaches every mark and move. Do the moves together!</span></div>
@@ -65,7 +61,7 @@
 </footer>
 <script>
   // Shows the downloads only for a paid order: the backend checks the Stripe session and
-  // returns private download links (the cards link only if the cards were bought).
+  // returns private download links.
   (function () {
     var API = 'https://inyournatureassessmentquizbackend-production.up.railway.app';
     var sid = new URLSearchParams(location.search).get('session_id');
@@ -78,10 +74,6 @@
         document.getElementById('tabletLink').href = d.downloads['book-tablet'];
         document.getElementById('bookDl').hidden = false;
         document.getElementById('videos').hidden = false;
-        if (d.cards && d.downloads.cards) {
-          document.getElementById('cardsLink').href = d.downloads.cards;
-          document.getElementById('addonTy').hidden = false;
-        }
       })
       .catch(function () {});
   })();
