@@ -1,6 +1,7 @@
 import { Fragment } from 'react'
 import { Link } from 'react-router'
 import Footer from '../components/Footer.jsx'
+import RadarSticker from '../components/RadarSticker.jsx'
 import KidsQuiz from '../components/KidsQuiz.jsx'
 import Reveal from '../components/Reveal.jsx'
 import Testimonials from '../components/Testimonials.jsx'
@@ -145,6 +146,8 @@ function Kids() {
         // eslint-disable-next-line react/no-danger
         dangerouslySetInnerHTML={{ __html: JSON.stringify(KIDS_SERVICE_SCHEMA) }}
       />
+
+      <RadarSticker />
 
       <header className="hero">
         <div className="hero-orbs" aria-hidden="true">

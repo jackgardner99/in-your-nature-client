@@ -1,0 +1,4 @@
+User-agent: *
+# RADAR Reading: buyer-only pages (video short links and the thank-you page)
+Disallow: /radar/
+Disallow: /radar-reading/thank-you/

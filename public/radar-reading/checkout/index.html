@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout · RADAR Reading Book 1 · In Your Nature</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Karla:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/radar-reading/style.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="18.5" stroke="#2F6E68" stroke-width="1.6"/><path d="M20 31c0-6-2.6-8.5-6.4-10.2C17 20 20 21.4 20 25.6" stroke="#8FBDB5" stroke-width="1.8" stroke-linecap="round"/><path d="M20 31c0-7.5 2.6-10 6.6-11.8C23 19 20 20.6 20 25" stroke="#22403F" stroke-width="1.8" stroke-linecap="round"/><path d="M20 31V16" stroke="#22403F" stroke-width="1.8" stroke-linecap="round"/><circle cx="20" cy="12.4" r="3.1" fill="#C9713D"/></svg>
+      In Your Nature
+    </a>
+    <nav class="nav"><a href="/radar-reading/">← Back to RADAR Reading</a></nav>
+  </div>
+</header>
+
+<section class="tight">
+  <div class="wrap cart-grid">
+
+    <!-- GALLERY: Kadi's 9 preview images (1200 px, Dec 2026). Never show the PDF. -->
+    <div class="gallery">
+      <div class="main"><img id="mainImg" src="/radar-reading/img/01-cover.jpg" alt="RADAR Reading Book 1 cover: Sounds &amp; First Words, ages 4 to 7"></div>
+      <div class="cap" id="cap">Front cover</div>
+      <div class="thumbs" id="thumbs">
+        <button class="on" data-src="/radar-reading/img/01-cover.jpg" data-cap="Front cover" data-alt="RADAR Reading Book 1 cover: Sounds &amp; First Words, ages 4 to 7"><img src="/radar-reading/img/01-cover.jpg" alt="RADAR Reading Book 1 cover: Sounds &amp; First Words, ages 4 to 7" loading="lazy"></button>
+        <button data-src="/radar-reading/img/02-contents.jpg" data-cap="What is inside" data-alt="Table of contents for RADAR Reading Book 1"><img src="/radar-reading/img/02-contents.jpg" alt="Table of contents for RADAR Reading Book 1" loading="lazy"></button>
+        <button data-src="/radar-reading/img/03-radar-in-60-seconds.jpg" data-cap="How the method works" data-alt="How RADAR Reading works: see the mark, do the move, say the sound"><img src="/radar-reading/img/03-radar-in-60-seconds.jpg" alt="How RADAR Reading works: see the mark, do the move, say the sound" loading="lazy"></button>
+        <button data-src="/radar-reading/img/04-marks-and-moves-key.jpg" data-cap="Every mark, move and hand sign" data-alt="Key to every RADAR Reading mark, dance move and hand sign"><img src="/radar-reading/img/04-marks-and-moves-key.jpg" alt="Key to every RADAR Reading mark, dance move and hand sign" loading="lazy"></button>
+        <button data-src="/radar-reading/img/05-unit1-first-sounds.jpg" data-cap="Unit 1: meet the first six sounds" data-alt="Unit 1 page introducing the sounds s, a, t, p, i, n with picture letters"><img src="/radar-reading/img/05-unit1-first-sounds.jpg" alt="Unit 1 page introducing the sounds s, a, t, p, i, n with picture letters" loading="lazy"></button>
+        <button data-src="/radar-reading/img/06-unit1-blend-the-sounds.jpg" data-cap="Unit 1: blend sounds into words" data-alt="Unit 1 page showing how to blend s-a-t into sat"><img src="/radar-reading/img/06-unit1-blend-the-sounds.jpg" alt="Unit 1 page showing how to blend s-a-t into sat" loading="lazy"></button>
+        <button data-src="/radar-reading/img/07-unit1-read-it.jpg" data-cap="Unit 1: first sentences" data-alt="Unit 1 page with a child&#x27;s first marked sentences"><img src="/radar-reading/img/07-unit1-read-it.jpg" alt="Unit 1 page with a child&#x27;s first marked sentences" loading="lazy"></button>
+        <button data-src="/radar-reading/img/08-unit8-first-story.jpg" data-cap="Unit 8: the first full story" data-alt="Unit 8 story page: Pat and Nan, fully marked"><img src="/radar-reading/img/08-unit8-first-story.jpg" alt="Unit 8 story page: Pat and Nan, fully marked" loading="lazy"></button>
+        <button data-src="/radar-reading/img/09-back-cover.jpg" data-cap="Back cover" data-alt="RADAR Reading Book 1 back cover"><img src="/radar-reading/img/09-back-cover.jpg" alt="RADAR Reading Book 1 back cover" loading="lazy"></button>
+      </div>
+    </div>
+
+    <!-- ORDER PANEL -->
+    <div class="panel">
+      <div class="eyebrow">Your order</div>
+      <h1>RADAR Reading Book 1</h1>
+      <p class="muted" style="margin:0;">Sounds &amp; First Words · Ages 4–7 · PreK–Grade 1</p>
+      <div class="price-line"><b>$37</b><span class="muted small">one-time</span></div>
+
+      <label class="option"><input type="radio" name="format" checked>
+        <span><strong>Digital book + video lessons</strong><br><span class="small muted">76-page workbook (PDF, print at home) and video lessons with Ms. Kadi for every unit. Instant access.</span></span></label>
+      <!-- JACK: turn this option on when the printed book is ready -->
+      <label class="option disabled"><input type="radio" name="format" disabled>
+        <span><strong>Printed book</strong> <span class="small">(coming soon)</span></span></label>
+
+      <ul class="checklist small" style="margin:14px 0 6px;">
+        <li>All 8 units, from first sounds to first stories</li>
+        <li>The RADAR theme song and every unit video</li>
+        <li>Picture letters, cut-outs, mini books and a certificate</li>
+      </ul>
+      <!-- JACK: connect the real checkout (Stripe, Shopify, etc.) here -->
+      <label class="field"><span>Your name</span><input type="text" id="buyerName" autocomplete="name" placeholder="First and last name"></label>
+      <label class="field"><span>Email (where we'll send your book)</span><input type="email" id="buyerEmail" autocomplete="email" placeholder="you@example.com"></label>
+      <div class="paybox" hidden>Secure payment form goes here</div>
+
+      <div class="summary">
+        <div><span>RADAR Reading Book 1</span><span>$37.00</span></div>
+        <div class="total"><span>Total</span><span id="total">$37.00</span></div>
+      </div>
+      <p style="margin:16px 0 6px;"><a class="btn" id="orderBtn" href="#" style="width:100%;">Complete my order</a></p>
+      <p class="small center" id="orderErr" role="alert" hidden style="color:#B0472A; margin:0 0 6px;">Something went wrong starting checkout. Please try again, or email radarreadingkids@gmail.com.</p>
+      <p class="small muted center" style="margin:0;">Secure checkout · <a href="/refunds/">30-day try-it guarantee</a> · By ordering you agree to our <a href="/terms/">Terms</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="band-white tight">
+  <div class="wrap narrow" style="margin:0 auto;">
+    <h2 class="center" style="font-size:30px;">What happens after you order</h2>
+    <ol class="after" style="margin-top:16px;">
+      <li><strong>Check your email.</strong> Your download link and video links arrive right away.</li>
+      <li><strong>Print the book</strong>, or open it on a tablet.</li>
+      <li><strong>Start with the theme song</strong>, then press play on Unit 1.</li>
+      <li><strong>About 10 minutes a day.</strong> Watch reading finally click.</li>
+    </ol>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>© 2026 In Your Nature · RADAR Reading is a Bortle Method program</div>
+    <div><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/refunds/">Refunds</a></div>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('#thumbs button').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('#thumbs button').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on');
+      document.getElementById('mainImg').src=b.dataset.src;
+      document.getElementById('mainImg').alt=b.dataset.alt;
+      document.getElementById('cap').textContent=b.dataset.cap;
+    });
+  });
+</script>
+<script>
+  // Checkout: the backend creates a Stripe Checkout Session (prices are set there, not here)
+  // and Stripe's secure page takes the payment, then returns to the thank-you page.
+  (function () {
+    var API = 'https://inyournatureassessmentquizbackend-production.up.railway.app';
+    var btn = document.getElementById('orderBtn');
+    var err = document.getElementById('orderErr');
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      if (btn.dataset.busy) return;
+      btn.dataset.busy = '1';
+      btn.textContent = 'One moment…';
+      err.hidden = true;
+      fetch(API + '/api/radar/checkout', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: document.getElementById('buyerName').value,
+          email: document.getElementById('buyerEmail').value
+        })
+      })
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          if (!d.ok || !d.url) throw new Error(d.error || 'no checkout url');
+          location.href = d.url;
+        })
+        .catch(function () {
+          delete btn.dataset.busy;
+          btn.textContent = 'Complete my order';
+          err.hidden = false;
+        });
+    });
+  })();
+</script>
+</body>
+</html>

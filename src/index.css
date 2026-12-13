@@ -1252,3 +1252,16 @@ footer .foot-fine {
     font-size: 36px;
   }
 }
+
+/* RADAR Reading banner on the Kids & Teens page (Kadi's sticker snippet, scoped) */
+.iyn-radar-sticker{--o:#C9713D;--t:#2F6E68;--td:#1F4F4B;--cream:#FFF8F0;display:flex;justify-content:center;padding:18px 12px 6px}
+.iyn-radar-sticker a{position:relative;display:flex;align-items:center;gap:18px;max-width:640px;width:100%;text-decoration:none;background:var(--cream);border:3px dashed var(--o);border-radius:28px;padding:18px 22px 18px 18px;box-shadow:0 10px 26px rgba(31,79,75,.18);transform:rotate(-1.5deg);transition:transform .2s ease,box-shadow .2s ease;font-family:"Karla",system-ui,sans-serif;color:var(--td)}
+.iyn-radar-sticker a:hover,.iyn-radar-sticker a:focus-visible{transform:rotate(0deg) scale(1.03);box-shadow:0 14px 32px rgba(31,79,75,.26);outline:none}
+.iyn-radar-sticker .badge{position:absolute;top:-16px;right:18px;background:var(--o);color:#fff;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:6px 14px;border-radius:999px;transform:rotate(4deg);box-shadow:0 4px 10px rgba(201,113,61,.35)}
+.iyn-radar-sticker img{width:92px;height:auto;border-radius:10px;flex:none;box-shadow:0 6px 14px rgba(0,0,0,.18);transform:rotate(-4deg)}
+.iyn-radar-sticker .txt{display:flex;flex-direction:column;gap:4px}
+.iyn-radar-sticker .q{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(22px,3.6vw,30px);line-height:1.15;color:var(--td)}
+.iyn-radar-sticker .s{font-size:16px;color:#4F6463}
+.iyn-radar-sticker .go{margin-top:6px;align-self:flex-start;background:var(--o);color:#fff;font-weight:800;font-size:16px;padding:9px 18px;border-radius:999px}
+@media (max-width:520px){.iyn-radar-sticker a{flex-direction:column;text-align:center;transform:rotate(-1deg)}.iyn-radar-sticker .go{align-self:center}.iyn-radar-sticker img{width:80px}}
+@media (prefers-reduced-motion:reduce){.iyn-radar-sticker a{transition:none}}
